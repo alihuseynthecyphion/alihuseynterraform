@@ -1,7 +1,7 @@
 terraform {
   backend "s3" {
-    bucket = "ali-terraform-state"
+    bucket = "s3bucketalihuseyn"
     key    = "terraform.tfstate"
-    region = "us-east-1"
+    region = "eu-north-1"
   }
 }
